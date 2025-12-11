@@ -1,0 +1,91 @@
+{
+  "project_info": {
+    "project_number": "651751295679",
+    "firebase_url": "https://treehouse-d76ad-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "treehouse-d76ad",
+    "storage_bucket": "treehouse-d76ad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:651751295679:android:3ba959aa64461dc4b5940a",
+        "android_client_info": {
+          "package_name": "com.example.booking_tree"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "651751295679-pe35cnc70o1h4l6r9je0a23e5ffa911o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMmCzKGhCIfwK-kfF6kZQR3lajtF_L14o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "651751295679-pe35cnc70o1h4l6r9je0a23e5ffa911o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "651751295679-sopftqathkpio4glqpfgdn3f5p312vhs.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.treehouseBooking"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:651751295679:android:d08cda8bd0a3f899b5940a",
+        "android_client_info": {
+          "package_name": "com.example.treehouse_booking"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "651751295679-u84l95qquojdepnv0a7hpeuf2d68g91j.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.treehouse_booking",
+            "certificate_hash": "d9159613ace663122cdb0089f05c7d507e37672c"
+          }
+        },
+        {
+          "client_id": "651751295679-pe35cnc70o1h4l6r9je0a23e5ffa911o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMmCzKGhCIfwK-kfF6kZQR3lajtF_L14o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "651751295679-pe35cnc70o1h4l6r9je0a23e5ffa911o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "651751295679-sopftqathkpio4glqpfgdn3f5p312vhs.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.treehouseBooking"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
